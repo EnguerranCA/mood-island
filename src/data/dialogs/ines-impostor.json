@@ -1,0 +1,262 @@
+{
+  "ines": [
+    {
+      "id": "start",
+      "character": "Inès",
+      "text": "*sursaute* Oh ! Désolée, j'étais perdue dans mes pensées... Je relisais mes notes pour la centième fois. J'ai une présentation demain et je suis persuadée que tout le monde va découvrir que je suis nulle.",
+      "choices": [
+        {
+          "id": "choice_1a",
+          "text": "Pourquoi tu penses ça ? Tu as eu de bons résultats jusqu'ici ?",
+          "nextDialogId": "dialog_2_results",
+          "effects": { "anxiety": -5 }
+        },
+        {
+          "id": "choice_1b",
+          "text": "Le syndrome de l'imposteur, ça te parle ?",
+          "nextDialogId": "dialog_2_impostor",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_1c",
+          "text": "C'est quoi le pire qui pourrait arriver ?",
+          "nextDialogId": "dialog_2_worst",
+          "effects": { "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_results",
+      "character": "Inès",
+      "text": "*rougit* Ben... oui, j'ai de bonnes notes. Mais c'est de la chance ! Ou alors les profs sont trop gentils. Ou ils se sont trompés. Un jour ils vont se rendre compte que je mérite pas d'être là.",
+      "choices": [
+        {
+          "id": "choice_2a",
+          "text": "La chance sur plusieurs examens ? Ça semble peu probable...",
+          "nextDialogId": "dialog_3_logic",
+          "effects": { "anxiety": -10 }
+        },
+        {
+          "id": "choice_2b",
+          "text": "Tu accepterais cette explication pour quelqu'un d'autre ?",
+          "nextDialogId": "dialog_3_others",
+          "effects": { "sociability": 5, "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_impostor",
+      "character": "Inès",
+      "text": "*écarquille les yeux* Tu connais ça ? Je... j'avais jamais mis de mot dessus. Je pensais juste que j'étais la seule à me sentir comme une fraude.",
+      "choices": [
+        {
+          "id": "choice_2c",
+          "text": "C'est très courant, surtout chez les personnes compétentes.",
+          "nextDialogId": "dialog_3_common",
+          "effects": { "anxiety": -15, "sociability": 10 }
+        },
+        {
+          "id": "choice_2d",
+          "text": "Beaucoup de gens brillants ressentent la même chose.",
+          "nextDialogId": "dialog_3_brilliant"
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_worst",
+      "character": "Inès",
+      "text": "*anxieuse* Le pire ? Que je bafouille, que je dise n'importe quoi, que tout le monde se regarde en se demandant comment j'ai pu arriver jusqu'ici... Et qu'on me retire ma bourse.",
+      "choices": [
+        {
+          "id": "choice_2e",
+          "text": "C'est vraiment réaliste comme scénario ?",
+          "nextDialogId": "dialog_3_realistic",
+          "effects": { "anxiety": -5 }
+        },
+        {
+          "id": "choice_2f",
+          "text": "Et si tu faisais une présentation moyenne, pas catastrophique ?",
+          "nextDialogId": "dialog_3_average",
+          "effects": { "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_logic",
+      "character": "Inès",
+      "text": "*froncement de sourcils* Je... je suppose. Mais je me dis toujours que la prochaine fois, ça va s'effondrer. Que cette fois c'était la dernière où j'ai eu de la chance.",
+      "choices": [
+        {
+          "id": "choice_3a",
+          "text": "Ça fait combien de \"dernières fois\" jusqu'ici ?",
+          "nextDialogId": "dialog_4_pattern",
+          "effects": { "anxiety": -10, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_others",
+      "character": "Inès",
+      "text": "*silence* ...Non. Si une amie me disait ça, je lui dirais qu'elle est trop dure avec elle-même. Que ses résultats parlent d'eux-mêmes.",
+      "choices": [
+        {
+          "id": "choice_3b",
+          "text": "Pourquoi ne pas t'accorder la même bienveillance ?",
+          "nextDialogId": "dialog_4_kindness",
+          "effects": { "sociability": 10, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_common",
+      "character": "Inès",
+      "text": "Chez les personnes compétentes ? *perplexe* Mais... si on est compétent, on devrait le savoir, non ?",
+      "choices": [
+        {
+          "id": "choice_3c",
+          "text": "Justement, plus on en sait, plus on réalise ce qu'on ne sait pas.",
+          "nextDialogId": "dialog_4_dunning",
+          "effects": { "motivation": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_brilliant",
+      "character": "Inès",
+      "text": "Des gens brillants... *murmure* Tu veux dire que peut-être... je suis pas nulle et que c'est juste mon cerveau qui me ment ?",
+      "choices": [
+        {
+          "id": "choice_3d",
+          "text": "Notre cerveau peut être notre pire critique parfois.",
+          "nextDialogId": "dialog_4_brain",
+          "effects": { "anxiety": -10, "sociability": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_realistic",
+      "character": "Inès",
+      "text": "*réfléchit* Bon... retirer ma bourse pour UNE présentation, c'est peut-être exagéré. Mais l'humiliation...",
+      "choices": [
+        {
+          "id": "choice_3e",
+          "text": "Les autres sont souvent moins attentifs à nos erreurs qu'on ne le croit.",
+          "nextDialogId": "dialog_4_spotlight",
+          "effects": { "anxiety": -10, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_average",
+      "character": "Inès",
+      "text": "*surprise* Moyenne ? Je... j'avais pas envisagé ça. Dans ma tête c'est soit parfait, soit catastrophe.",
+      "choices": [
+        {
+          "id": "choice_3f",
+          "text": "La plupart des choses dans la vie sont entre les deux.",
+          "nextDialogId": "dialog_4_nuance",
+          "effects": { "motivation": 10, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_pattern",
+      "character": "Inès",
+      "text": "*compte sur ses doigts* Euh... le bac, l'entrée en fac, chaque partiel, mon stage... *petit rire nerveux* OK, ça fait beaucoup de \"chance\" quand même.",
+      "choices": [
+        {
+          "id": "choice_4a",
+          "text": "À un moment, il faut accepter que c'est peut-être du mérite.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_kindness",
+      "character": "Inès",
+      "text": "*yeux humides* Je... je sais pas. J'ai l'impression que si je me félicite, je vais devenir arrogante ou me reposer sur mes lauriers.",
+      "choices": [
+        {
+          "id": "choice_4b",
+          "text": "Reconnaître son travail n'est pas de l'arrogance.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 10, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_dunning",
+      "character": "Inès",
+      "text": "*s'illumine* Attends... tu veux dire que les gens qui doutent pas de leurs compétences sont peut-être ceux qui devraient le plus douter ?",
+      "choices": [
+        {
+          "id": "choice_4c",
+          "text": "C'est souvent le cas, oui. Le doute peut être signe de conscience.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_brain",
+      "character": "Inès",
+      "text": "Mon pire critique... *soupir* C'est vrai que j'aurais jamais autant de méchanceté envers quelqu'un d'autre qu'envers moi-même.",
+      "choices": [
+        {
+          "id": "choice_4d",
+          "text": "Et si tu te parlais comme à une amie ?",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 10, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_spotlight",
+      "character": "Inès",
+      "text": "C'est vrai... Je me souviens même pas de la dernière présentation ratée de quelqu'un d'autre. Mais je me souviens de chaque erreur que MOI j'ai faite.",
+      "choices": [
+        {
+          "id": "choice_4e",
+          "text": "On est tous le héros de notre propre film, personne ne scrute autant que nous-mêmes.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "anxiety": -15, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_nuance",
+      "character": "Inès",
+      "text": "*respire* Entre les deux... Donc une présentation \"ok\", c'est acceptable ? Je suis pas obligée d'être parfaite pour mériter ma place ?",
+      "choices": [
+        {
+          "id": "choice_4f",
+          "text": "Tu mérites ta place parce que tu y es, pas parce que tu es parfaite.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_5_final",
+      "character": "Inès",
+      "text": "*grand sourire* Tu sais quoi ? Je vais essayer quelque chose de nouveau. Demain, même si je bafouille, je vais me dire \"bien joué d'avoir osé\". C'est déjà un début, non ?",
+      "choices": [
+        {
+          "id": "choice_final",
+          "text": "C'est un excellent début. Tu vas assurer.",
+          "nextDialogId": "ending",
+          "effects": { "motivation": 10, "sociability": 5 }
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "character": "Inès",
+      "text": "*te serre dans ses bras brièvement* Merci. Vraiment. Je retourne à mes notes mais... avec un peu moins de haine envers moi-même cette fois ! *rire*",
+      "choices": [],
+      "isEnding": true,
+      "endingQuestion": "Et toi ? Dans quels domaines de ta vie as-tu tendance à minimiser tes réussites ? Qu'est-ce que tu dirais à un(e) ami(e) qui aurait accompli les mêmes choses que toi ?"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "maya": [
+    {
+      "id": "start",
+      "character": "Maya",
+      "text": "*entourée de livres et de fiches, cernes sous les yeux* Chut chut chut, je peux pas parler, j'ai mes partiels dans 3 semaines. Chaque minute compte. CHAQUE. MINUTE.",
+      "choices": [
+        {
+          "id": "choice_1a",
+          "text": "3 semaines c'est pas mal comme délai quand même...",
+          "nextDialogId": "dialog_2_time",
+          "effects": { "anxiety": -5 }
+        },
+        {
+          "id": "choice_1b",
+          "text": "Tu as dormi combien d'heures cette nuit ?",
+          "nextDialogId": "dialog_2_sleep",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_1c",
+          "text": "Et si tu prenais 5 minutes de pause ?",
+          "nextDialogId": "dialog_2_pause",
+          "effects": { "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_time",
+      "character": "Maya",
+      "text": "*rire nerveux* 3 semaines ?! Tu te rends pas compte de TOUT ce que j'ai à apprendre ! Les autres ont commencé il y a des mois. Je suis en retard. Je suis TOUJOURS en retard.",
+      "choices": [
+        {
+          "id": "choice_2a",
+          "text": "Tu te compares beaucoup aux autres ?",
+          "nextDialogId": "dialog_3_comparison",
+          "effects": { "sociability": 10 }
+        },
+        {
+          "id": "choice_2b",
+          "text": "Comment tu sais ce que font les autres ?",
+          "nextDialogId": "dialog_3_know",
+          "effects": { "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_sleep",
+      "character": "Maya",
+      "text": "*compte* Euh... 4 heures ? 5 ? Le sommeil c'est pour les faibles. Je dormirai quand j'aurai ma mention.",
+      "choices": [
+        {
+          "id": "choice_2c",
+          "text": "Tu sais que le cerveau consolide les apprentissages pendant le sommeil ?",
+          "nextDialogId": "dialog_3_brain",
+          "effects": { "motivation": 10 }
+        },
+        {
+          "id": "choice_2d",
+          "text": "Et ta santé dans tout ça ?",
+          "nextDialogId": "dialog_3_health",
+          "effects": { "anxiety": -5, "sociability": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_pause",
+      "character": "Maya",
+      "text": "*paniquée* UNE PAUSE ?! Non non non, si je m'arrête je perds le rythme. Et puis c'est 5 minutes de perdues. 5 minutes ça peut faire la différence.",
+      "choices": [
+        {
+          "id": "choice_2e",
+          "text": "La différence entre quoi et quoi exactement ?",
+          "nextDialogId": "dialog_3_difference",
+          "effects": { "anxiety": -10 }
+        },
+        {
+          "id": "choice_2f",
+          "text": "Tu arrives vraiment à te concentrer dans cet état ?",
+          "nextDialogId": "dialog_3_focus",
+          "effects": { "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_comparison",
+      "character": "Maya",
+      "text": "*baisse les yeux* Tout le temps. Sur Insta y'a cette fille de ma promo qui poste ses fiches parfaites. Elle a l'air tellement organisée et sereine...",
+      "choices": [
+        {
+          "id": "choice_3a",
+          "text": "Les réseaux montrent une version éditée de la réalité.",
+          "nextDialogId": "dialog_4_social",
+          "effects": { "anxiety": -15, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_know",
+      "character": "Maya",
+      "text": "*hésite* Ben... ils ont l'air tellement détendus en cours. Ils comprennent tout du premier coup. Moi je dois relire 10 fois pour comprendre.",
+      "choices": [
+        {
+          "id": "choice_3b",
+          "text": "Tu vois leur façade, pas leur travail en coulisses.",
+          "nextDialogId": "dialog_4_facade",
+          "effects": { "anxiety": -10, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_brain",
+      "character": "Maya",
+      "text": "*s'arrête* Consolidation... ? Attends, tu veux dire que réviser sans dormir c'est contre-productif ?",
+      "choices": [
+        {
+          "id": "choice_3c",
+          "text": "Exactement. Ton cerveau a besoin de repos pour retenir ce que tu apprends.",
+          "nextDialogId": "dialog_4_science",
+          "effects": { "motivation": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_health",
+      "character": "Maya",
+      "text": "*voix qui tremble* Ma santé ? Elle attendra. Les examens c'est maintenant. Je peux pas me permettre de... *se frotte les yeux* J'ai mal à la tête depuis 3 jours en fait.",
+      "choices": [
+        {
+          "id": "choice_3d",
+          "text": "Tu ne pourras pas passer tes examens si tu tombes malade avant.",
+          "nextDialogId": "dialog_4_sick",
+          "effects": { "anxiety": -10, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_difference",
+      "character": "Maya",
+      "text": "*réfléchit* Entre... réussir et échouer ? Entre rendre mes parents fiers et... *voix brisée* ...les décevoir encore.",
+      "choices": [
+        {
+          "id": "choice_3e",
+          "text": "\"Encore\" ? Tu as déjà échoué avant ?",
+          "nextDialogId": "dialog_4_failure",
+          "effects": { "sociability": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_focus",
+      "character": "Maya",
+      "text": "*silence* ...Non. Je relis la même page depuis 20 minutes et j'ai rien retenu. Mais si je m'arrête c'est pire parce que je culpabilise.",
+      "choices": [
+        {
+          "id": "choice_3f",
+          "text": "Réviser fatiguée, c'est comme ne pas réviser mais en étant épuisée.",
+          "nextDialogId": "dialog_4_productive",
+          "effects": { "motivation": 10, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_social",
+      "character": "Maya",
+      "text": "*réalise* Version éditée... C'est vrai qu'elle poste jamais ses moments de doute. Peut-être qu'elle stresse autant que moi en secret.",
+      "choices": [
+        {
+          "id": "choice_4a",
+          "text": "Très probablement. Concentre-toi sur TON chemin.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 10, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_facade",
+      "character": "Maya",
+      "text": "Leur façade... *petit rire* Comme la mienne en fait. En cours je fais genre tout va bien. Personne sait que je panique à l'intérieur.",
+      "choices": [
+        {
+          "id": "choice_4b",
+          "text": "Peut-être que vous portez tous le même masque.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_science",
+      "character": "Maya",
+      "text": "*se laisse tomber sur sa chaise* Donc toutes ces nuits blanches... j'ai peut-être fait plus de mal que de bien ? Oh non...",
+      "choices": [
+        {
+          "id": "choice_4c",
+          "text": "C'est pas trop tard pour changer. Révise efficacement ET dors.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_sick",
+      "character": "Maya",
+      "text": "*larmes aux yeux* T'as raison... Si je suis clouée au lit le jour J, toute cette souffrance aura servi à rien.",
+      "choices": [
+        {
+          "id": "choice_4d",
+          "text": "Prends soin de toi. C'est pas du temps perdu, c'est un investissement.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "anxiety": -15, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_failure",
+      "character": "Maya",
+      "text": "*fond en larmes* Non ! J'ai jamais échoué ! Mais c'est pour ça que j'ai tellement peur. Je sais pas ce qui se passera si ça arrive. Et si je suis rien sans mes notes ?",
+      "choices": [
+        {
+          "id": "choice_4e",
+          "text": "Tu es tellement plus qu'un bulletin de notes.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "anxiety": -20, "sociability": 15, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_productive",
+      "character": "Maya",
+      "text": "*moment de clarté* Épuisée ET rien retenu... C'est exactement ce que je fais. Je travaille pour le sentiment de travailler, pas pour le résultat.",
+      "choices": [
+        {
+          "id": "choice_4f",
+          "text": "Qualité sur quantité. 2h concentrée vaut mieux que 8h épuisée.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_5_final",
+      "character": "Maya",
+      "text": "*respire profondément* OK. Je vais essayer de... respirer. De dormir ce soir. De faire confiance à ce que j'ai déjà appris. C'est difficile mais... je vais essayer.",
+      "choices": [
+        {
+          "id": "choice_final",
+          "text": "C'est courageux de ta part. Tu mérites autant de bienveillance que tes études.",
+          "nextDialogId": "ending",
+          "effects": { "sociability": 10, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "character": "Maya",
+      "text": "*ferme un livre* Tu sais quoi ? Je vais aller me faire un thé et dormir tôt ce soir. Pour une fois. *sourit faiblement* Mes examens seront toujours là demain, mais moi je dois tenir.",
+      "choices": [],
+      "isEnding": true,
+      "endingQuestion": "Et toi ? À quand remonte la dernière fois où tu t'es mis(e) une pression énorme pour quelque chose ? Cette pression t'a-t-elle aidé(e) ou handicapé(e) ? Comment pourrais-tu être plus doux/douce avec toi-même ?"
+    }
+  ]
+}

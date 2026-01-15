@@ -1,0 +1,248 @@
+{
+  "leo": [
+    {
+      "id": "start",
+      "character": "Léo",
+      "text": "Oh, salut... *soupir* Désolé, je suis pas très bavard aujourd'hui. Ça fait trois mois que je suis ici pour mes études et... ma famille me manque terriblement.",
+      "choices": [
+        {
+          "id": "choice_1a",
+          "text": "Je comprends, c'est difficile d'être loin de chez soi.",
+          "nextDialogId": "dialog_2_empathy",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_1b",
+          "text": "Tu leur parles souvent au moins ?",
+          "nextDialogId": "dialog_2_practical"
+        },
+        {
+          "id": "choice_1c",
+          "text": "Qu'est-ce qui te manque le plus exactement ?",
+          "nextDialogId": "dialog_2_explore",
+          "effects": { "anxiety": -5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_empathy",
+      "character": "Léo",
+      "text": "*les yeux brillants* Tu... tu comprends vraiment ? Parfois j'ai l'impression que les autres trouvent ça ridicule. Genre \"t'es adulte maintenant, grandis un peu\".",
+      "choices": [
+        {
+          "id": "choice_2a",
+          "text": "Ce n'est pas ridicule du tout. Nos racines comptent.",
+          "nextDialogId": "dialog_3_validation",
+          "effects": { "sociability": 5, "anxiety": -10 }
+        },
+        {
+          "id": "choice_2b",
+          "text": "Les gens qui disent ça n'ont peut-être jamais vécu ça.",
+          "nextDialogId": "dialog_3_understanding"
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_practical",
+      "character": "Léo",
+      "text": "Oui, on s'appelle presque tous les jours... Mais c'est pas pareil, tu vois ? L'odeur de la cuisine de ma mère, le bruit de mon quartier, mon chien qui m'attend à la porte...",
+      "choices": [
+        {
+          "id": "choice_2c",
+          "text": "C'est tous ces petits détails qui font \"chez soi\".",
+          "nextDialogId": "dialog_3_details",
+          "effects": { "anxiety": -5 }
+        },
+        {
+          "id": "choice_2d",
+          "text": "Tu pourrais recréer certaines de ces choses ici ?",
+          "nextDialogId": "dialog_3_create",
+          "effects": { "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_explore",
+      "character": "Léo",
+      "text": "*réfléchit* C'est bizarre mais... c'est surtout les moments ordinaires. Les dimanches en famille, les repas où tout le monde parle en même temps, même les disputes parfois...",
+      "choices": [
+        {
+          "id": "choice_2e",
+          "text": "Les moments ordinaires sont souvent les plus précieux.",
+          "nextDialogId": "dialog_3_ordinary",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_2f",
+          "text": "Tu as créé de nouveaux rituels ici ?",
+          "nextDialogId": "dialog_3_rituals",
+          "effects": { "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_validation",
+      "character": "Léo",
+      "text": "*sourire timide* Merci... J'avais besoin d'entendre ça. Tu sais, je culpabilise parfois. Mes parents ont fait des sacrifices pour que je sois ici, et moi je pleure dans mon coin.",
+      "choices": [
+        {
+          "id": "choice_3a",
+          "text": "Ressentir le manque ne diminue pas ta gratitude.",
+          "nextDialogId": "dialog_4_guilt",
+          "effects": { "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_understanding",
+      "character": "Léo",
+      "text": "C'est vrai... Ma coloc' a grandi dans la même ville que son université. Elle peut pas comprendre ce que c'est de tout recommencer à zéro, loin de tout ce qu'on connaît.",
+      "choices": [
+        {
+          "id": "choice_3b",
+          "text": "Chacun a ses propres défis. Le tien est réel et valide.",
+          "nextDialogId": "dialog_4_guilt",
+          "effects": { "anxiety": -10, "sociability": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_details",
+      "character": "Léo",
+      "text": "Exactement ! C'est pas juste un lieu, c'est... une sensation. Un sentiment de sécurité que j'arrive pas à retrouver ici.",
+      "choices": [
+        {
+          "id": "choice_3c",
+          "text": "La sécurité peut aussi se construire, petit à petit.",
+          "nextDialogId": "dialog_4_security",
+          "effects": { "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_create",
+      "character": "Léo",
+      "text": "*s'anime un peu* Tu veux dire comme... faire des plats de chez moi ? J'ai jamais essayé en fait. Ma mère m'a donné des recettes avant de partir mais je les ai jamais ouvertes...",
+      "choices": [
+        {
+          "id": "choice_3d",
+          "text": "Ça pourrait être un bon début pour te sentir plus chez toi.",
+          "nextDialogId": "dialog_4_cooking",
+          "effects": { "motivation": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_ordinary",
+      "character": "Léo",
+      "text": "Oui... On réalise jamais sur le moment. Je pensais que c'était ennuyeux, ces dimanches. Maintenant je donnerais tout pour en revivre un.",
+      "choices": [
+        {
+          "id": "choice_3e",
+          "text": "Tu pourras les revivre. En attendant, tu peux créer de nouveaux souvenirs ici.",
+          "nextDialogId": "dialog_4_new_memories",
+          "effects": { "sociability": 10, "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_rituals",
+      "character": "Léo",
+      "text": "*secoue la tête* Non, pas vraiment... Je passe la plupart de mon temps libre seul dans ma chambre à regarder des photos ou à appeler ma famille.",
+      "choices": [
+        {
+          "id": "choice_3f",
+          "text": "Et si tu commençais quelque chose de nouveau ici ?",
+          "nextDialogId": "dialog_4_new_start",
+          "effects": { "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_guilt",
+      "character": "Léo",
+      "text": "*prend une grande inspiration* Tu as raison. Je peux être reconnaissant ET avoir le droit de me sentir triste. C'est pas contradictoire en fait...",
+      "choices": [
+        {
+          "id": "choice_4a",
+          "text": "Exactement. Les émotions peuvent coexister.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "anxiety": -10, "sociability": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_security",
+      "character": "Léo",
+      "text": "Construire... *réfléchit* C'est vrai que j'ai pas vraiment essayé. J'attendais que ça vienne tout seul, que je me sente chez moi par magie.",
+      "choices": [
+        {
+          "id": "choice_4b",
+          "text": "Ça demande des efforts, mais c'est possible.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_cooking",
+      "character": "Léo",
+      "text": "*sourit vraiment pour la première fois* Tu sais quoi ? Je vais le faire. Ce weekend, je fais le tajine de ma mère. Et peut-être que j'inviterai ma coloc'...",
+      "choices": [
+        {
+          "id": "choice_4c",
+          "text": "C'est une super idée ! Tu crées un pont entre tes deux \"chez toi\".",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 15, "motivation": 10, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_new_memories",
+      "character": "Léo",
+      "text": "De nouveaux souvenirs... *s'illumine* Tu crois que je peux avoir deux \"chez moi\" ? Celui de mon enfance et celui que je construis ici ?",
+      "choices": [
+        {
+          "id": "choice_4d",
+          "text": "Absolument. Le cœur a de la place pour plusieurs foyers.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 10, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_new_start",
+      "character": "Léo",
+      "text": "Nouveau... *hésite* J'ai peur que si je m'attache ici, ça veut dire que j'oublie d'où je viens.",
+      "choices": [
+        {
+          "id": "choice_4e",
+          "text": "S'ouvrir au nouveau ne ferme pas la porte au passé.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "anxiety": -15, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_5_final",
+      "character": "Léo",
+      "text": "*te regarde avec gratitude* Merci d'avoir pris le temps de m'écouter. Je crois que j'avais besoin de mettre des mots sur tout ça. Le mal du pays, c'est pas une faiblesse... c'est juste la preuve qu'on a des gens qu'on aime quelque part. Et ça, c'est plutôt beau non ?",
+      "choices": [
+        {
+          "id": "choice_final",
+          "text": "C'est une très belle façon de voir les choses, Léo.",
+          "nextDialogId": "ending",
+          "effects": { "sociability": 10, "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "character": "Léo",
+      "text": "Bon, je te laisse. Je vais appeler ma mère pour lui demander sa vraie recette de tajine. *sourire* À bientôt, voisin(e) !",
+      "choices": [],
+      "isEnding": true,
+      "endingQuestion": "Et toi ? Y a-t-il un endroit, une personne ou un moment qui te manque particulièrement en ce moment ? Qu'est-ce que tu pourrais faire pour te sentir plus connecté(e) à ce qui compte pour toi ?"
+    }
+  ]
+}

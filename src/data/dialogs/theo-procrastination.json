@@ -1,0 +1,262 @@
+{
+  "theo": [
+    {
+      "id": "start",
+      "character": "Théo",
+      "text": "*affalé sur son canapé, manette en main* Oh hey ! Entre, entre. Je fais juste une pause de 5 minutes... *regarde l'heure* ...depuis 3 heures. J'ai un dossier à rendre pour lundi mais c'est bon, j'ai le temps.",
+      "choices": [
+        {
+          "id": "choice_1a",
+          "text": "On est samedi soir, Théo...",
+          "nextDialogId": "dialog_2_time",
+          "effects": { "anxiety": 5 }
+        },
+        {
+          "id": "choice_1b",
+          "text": "Qu'est-ce qui te bloque pour t'y mettre ?",
+          "nextDialogId": "dialog_2_block",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_1c",
+          "text": "Tu fais souvent des \"pauses de 5 minutes\" ?",
+          "nextDialogId": "dialog_2_habit",
+          "effects": { "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_time",
+      "character": "Théo",
+      "text": "*panique soudaine* SAMEDI ?! Je pensais qu'on était... *vérifie son téléphone* ...oh non. OK mais demain je m'y mets direct. Promis. Genre vraiment cette fois.",
+      "choices": [
+        {
+          "id": "choice_2a",
+          "text": "Combien de fois tu t'es dit ça cette semaine ?",
+          "nextDialogId": "dialog_3_promises",
+          "effects": { "anxiety": -5 }
+        },
+        {
+          "id": "choice_2b",
+          "text": "Et si tu commençais juste 10 minutes maintenant ?",
+          "nextDialogId": "dialog_3_now",
+          "effects": { "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_block",
+      "character": "Théo",
+      "text": "*pose la manette* Bloquer ? Je suis pas bloqué ! C'est juste que... *soupir* OK, peut-être un peu. Le dossier est tellement énorme que je sais même pas par où commencer.",
+      "choices": [
+        {
+          "id": "choice_2c",
+          "text": "Tu as essayé de le découper en petites étapes ?",
+          "nextDialogId": "dialog_3_steps",
+          "effects": { "motivation": 10, "anxiety": -10 }
+        },
+        {
+          "id": "choice_2d",
+          "text": "L'idée de commencer te fait ressentir quoi exactement ?",
+          "nextDialogId": "dialog_3_feeling"
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_habit",
+      "character": "Théo",
+      "text": "*grimace* Euh... peut-être. Genre tout le temps ? C'est un talent à ce stade. Je suis champion olympique de l'évitement productif.",
+      "choices": [
+        {
+          "id": "choice_2e",
+          "text": "\"Évitement productif\" ? C'est-à-dire ?",
+          "nextDialogId": "dialog_3_avoidance",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_2f",
+          "text": "Ça te rend heureux cette façon de faire ?",
+          "nextDialogId": "dialog_3_happy",
+          "effects": { "anxiety": -5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_promises",
+      "character": "Théo",
+      "text": "*compte* Lundi j'ai dit \"mardi\", mardi j'ai dit \"après le sport\", mercredi... *s'effondre* Je suis nul. Je SAIS que je dois le faire et j'y arrive pas.",
+      "choices": [
+        {
+          "id": "choice_3a",
+          "text": "Tu n'es pas nul. La procrastination c'est souvent de l'anxiété déguisée.",
+          "nextDialogId": "dialog_4_anxiety",
+          "effects": { "anxiety": -15, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_now",
+      "character": "Théo",
+      "text": "*regarde sa console, puis toi* 10 minutes ? Juste 10 ? ...C'est trop facile, y'a un piège. Personne commence un dossier en 10 minutes.",
+      "choices": [
+        {
+          "id": "choice_3b",
+          "text": "L'objectif c'est pas de finir, c'est de commencer. 10 minutes, c'est tout.",
+          "nextDialogId": "dialog_4_start",
+          "effects": { "motivation": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_steps",
+      "character": "Théo",
+      "text": "Découper ? Non je... je regarde le truc en entier et je me dis \"wow c'est énorme\" et je vais faire autre chose. C'est ma technique.",
+      "choices": [
+        {
+          "id": "choice_3c",
+          "text": "Et si la première étape c'était juste \"ouvrir le document\" ?",
+          "nextDialogId": "dialog_4_tiny",
+          "effects": { "motivation": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_feeling",
+      "character": "Théo",
+      "text": "*réfléchit vraiment* Quand je pense à commencer... je ressens comme une pression sur la poitrine. Et si c'est nul ? Et si je suis pas capable ?",
+      "choices": [
+        {
+          "id": "choice_3d",
+          "text": "Donc tu procrastines pour éviter de confronter cette peur ?",
+          "nextDialogId": "dialog_4_fear",
+          "effects": { "anxiety": -10, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_avoidance",
+      "character": "Théo",
+      "text": "Tu sais, ranger ma chambre à fond au lieu de bosser, regarder des tutos YouTube \"pour me préparer\", refaire ma to-do list 15 fois... Je suis occupé mais je fais rien d'utile.",
+      "choices": [
+        {
+          "id": "choice_3e",
+          "text": "C'est plus facile de faire des tâches qui ont pas d'enjeu.",
+          "nextDialogId": "dialog_4_stakes",
+          "effects": { "motivation": 10, "anxiety": -5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_happy",
+      "character": "Théo",
+      "text": "*silence* ...Non. Je me sens coupable H24. Même quand je joue, je pense au dossier. Du coup je profite même pas de mes \"pauses\".",
+      "choices": [
+        {
+          "id": "choice_3f",
+          "text": "Tu vis dans un entre-deux où tu ne travailles ni ne te reposes vraiment.",
+          "nextDialogId": "dialog_4_limbo",
+          "effects": { "anxiety": -10, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_anxiety",
+      "character": "Théo",
+      "text": "De l'anxiété ? *écarquille les yeux* Je pensais que c'était juste de la flemme... Mais c'est vrai que plus je repousse, plus j'angoisse.",
+      "choices": [
+        {
+          "id": "choice_4a",
+          "text": "C'est un cercle vicieux. Mais tu peux le briser.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_start",
+      "character": "Théo",
+      "text": "*se lève lentement* Juste commencer... OK. Et si après 10 minutes j'ai pas envie de continuer ?",
+      "choices": [
+        {
+          "id": "choice_4b",
+          "text": "Alors tu arrêtes. Sans culpabilité. Mais souvent, le plus dur c'est le premier pas.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "sociability": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_tiny",
+      "character": "Théo",
+      "text": "Juste... ouvrir le document ? *rire nerveux* C'est tellement petit que ça semble stupide. Mais en même temps... je l'ai pas encore fait.",
+      "choices": [
+        {
+          "id": "choice_4c",
+          "text": "Les petites victoires s'accumulent. Commence ridiculement petit.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 20 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_fear",
+      "character": "Théo",
+      "text": "La peur de pas être capable... *voix basse* Ouais. C'est plus facile de dire \"j'ai pas eu le temps\" que d'admettre que j'ai essayé et que c'était nul.",
+      "choices": [
+        {
+          "id": "choice_4d",
+          "text": "Une version imparfaite rendue vaut mieux qu'une version parfaite imaginaire.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "anxiety": -15, "motivation": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_stakes",
+      "character": "Théo",
+      "text": "Pas d'enjeu... C'est ça. Si je range mal ma chambre, c'est pas grave. Si mon dossier est mauvais... ça dit quelque chose sur MOI.",
+      "choices": [
+        {
+          "id": "choice_4e",
+          "text": "Un travail n'est pas ton identité. C'est juste un travail.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "anxiety": -15, "sociability": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_limbo",
+      "character": "Théo",
+      "text": "Un entre-deux... *tilt* C'est exactement ça. Je suis jamais vraiment présent nulle part. Ni au travail, ni dans mes loisirs.",
+      "choices": [
+        {
+          "id": "choice_4f",
+          "text": "Choisis consciemment : soit tu bosses, soit tu te reposes vraiment.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 10, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_5_final",
+      "character": "Théo",
+      "text": "*éteint la console* OK. Tu sais quoi ? Je vais essayer ta technique. Juste 10 minutes. Et si j'y arrive, je m'autorise une vraie pause après, sans culpabilité.",
+      "choices": [
+        {
+          "id": "choice_final",
+          "text": "C'est un super plan. Tu vas voir, le plus dur c'est vraiment de s'y mettre.",
+          "nextDialogId": "ending",
+          "effects": { "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "character": "Théo",
+      "text": "*ouvre son laptop* Bon allez, je m'y mets ! ...Wow, j'ai dit ça à voix haute. Maintenant faut que je le fasse. Merci de m'avoir botté les fesses gentiment !",
+      "choices": [],
+      "isEnding": true,
+      "endingQuestion": "Et toi ? Qu'est-ce que tu repousses en ce moment ? Quelle serait la plus petite action possible que tu pourrais faire dans les 2 prochaines minutes pour avancer ?"
+    }
+  ]
+}

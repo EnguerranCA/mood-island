@@ -1,0 +1,262 @@
+{
+  "jules": [
+    {
+      "id": "start",
+      "character": "Jules",
+      "text": "*sursaute en ouvrant la porte* Oh ! Je... j'attendais personne. Ça fait longtemps que quelqu'un a frappé ici. Entre, je suppose...",
+      "choices": [
+        {
+          "id": "choice_1a",
+          "text": "Ça fait longtemps que tu n'as pas eu de visite ?",
+          "nextDialogId": "dialog_2_visit",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_1b",
+          "text": "Comment tu vas ?",
+          "nextDialogId": "dialog_2_how",
+          "effects": { "anxiety": -5 }
+        },
+        {
+          "id": "choice_1c",
+          "text": "C'est cosy chez toi !",
+          "nextDialogId": "dialog_2_cosy"
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_visit",
+      "character": "Jules",
+      "text": "*détourne le regard* Ouais... quelques mois peut-être ? J'ai perdu le compte. Les gens ont leur vie, tu sais. Et j'ai jamais été doué pour... maintenir le contact.",
+      "choices": [
+        {
+          "id": "choice_2a",
+          "text": "Quelques mois sans voir personne, c'est beaucoup...",
+          "nextDialogId": "dialog_3_long",
+          "effects": { "sociability": 10, "anxiety": -5 }
+        },
+        {
+          "id": "choice_2b",
+          "text": "Tu as essayé de contacter des gens récemment ?",
+          "nextDialogId": "dialog_3_contact",
+          "effects": { "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_how",
+      "character": "Jules",
+      "text": "*hausse les épaules* Ça va... Enfin, ça va. C'est le mot qu'on dit, non ? *petit rire sec* En vrai ? Je sais plus vraiment.",
+      "choices": [
+        {
+          "id": "choice_2c",
+          "text": "Qu'est-ce qui se passe ?",
+          "nextDialogId": "dialog_3_what",
+          "effects": { "sociability": 10 }
+        },
+        {
+          "id": "choice_2d",
+          "text": "Depuis quand tu te sens comme ça ?",
+          "nextDialogId": "dialog_3_when",
+          "effects": { "anxiety": -5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_cosy",
+      "character": "Jules",
+      "text": "*regarde autour* Tu trouves ? Je... *silence* J'ai pas vraiment de point de comparaison. Je sors pas beaucoup pour voir d'autres endroits.",
+      "choices": [
+        {
+          "id": "choice_2e",
+          "text": "Tu restes souvent chez toi ?",
+          "nextDialogId": "dialog_3_home",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_2f",
+          "text": "Qu'est-ce que tu fais de tes journées ?",
+          "nextDialogId": "dialog_3_days",
+          "effects": { "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_long",
+      "character": "Jules",
+      "text": "*voix basse* Au début ça me dérangeait pas. J'aime ma tranquillité. Mais maintenant... les murs commencent à se rapprocher, tu vois ce que je veux dire ?",
+      "choices": [
+        {
+          "id": "choice_3a",
+          "text": "La solitude choisie et la solitude subie, c'est pas pareil.",
+          "nextDialogId": "dialog_4_chosen",
+          "effects": { "anxiety": -15, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_contact",
+      "character": "Jules",
+      "text": "*secoue la tête* À quoi bon ? Ils ont tous leur vie maintenant. Leurs potes, leurs couples. Je serais juste un poids, celui qu'on invite par pitié.",
+      "choices": [
+        {
+          "id": "choice_3b",
+          "text": "Tu te mets à leur place sans leur demander leur avis.",
+          "nextDialogId": "dialog_4_assume",
+          "effects": { "sociability": 15, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_what",
+      "character": "Jules",
+      "text": "*s'assoit lourdement* C'est comme... être dans une bulle. Je vois les autres vivre à travers mon écran. Ils font des trucs, sortent, rient. Et moi je suis là, spectateur de vies que je vis pas.",
+      "choices": [
+        {
+          "id": "choice_3c",
+          "text": "Tu aimerais faire partie de ces moments ?",
+          "nextDialogId": "dialog_4_part",
+          "effects": { "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_when",
+      "character": "Jules",
+      "text": "*réfléchit* Progressivement je crois. Au lycée j'avais des potes. En prépa tout le monde était occupé. Et maintenant... j'ai oublié comment on fait pour... connecter.",
+      "choices": [
+        {
+          "id": "choice_3d",
+          "text": "C'est une compétence, ça peut se réapprendre.",
+          "nextDialogId": "dialog_4_skill",
+          "effects": { "motivation": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_home",
+      "character": "Jules",
+      "text": "Je sors pour les cours, les courses. C'est tout. *soupir* Y'a des jours où j'ai parlé à personne sauf à la caissière du supermarché.",
+      "choices": [
+        {
+          "id": "choice_3e",
+          "text": "Ça doit être difficile à vivre au quotidien.",
+          "nextDialogId": "dialog_4_daily",
+          "effects": { "anxiety": -10, "sociability": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_days",
+      "character": "Jules",
+      "text": "Cours, séries, jeux vidéo, dodo. Repeat. *petit rire triste* Glamour hein ? Parfois un jour entier passe sans que je m'en rende compte.",
+      "choices": [
+        {
+          "id": "choice_3f",
+          "text": "Tu te sens comment dans cette routine ?",
+          "nextDialogId": "dialog_4_routine",
+          "effects": { "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_chosen",
+      "character": "Jules",
+      "text": "*les yeux brillants* Subie... C'est le mot. Je me suis pas choisi ça. Ça s'est juste... installé. Et maintenant je sais plus comment en sortir.",
+      "choices": [
+        {
+          "id": "choice_4a",
+          "text": "Le premier pas c'est de reconnaître que tu veux que ça change.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_assume",
+      "character": "Jules",
+      "text": "*surprise* Je... t'as raison. J'ai jamais vraiment demandé. J'ai décidé tout seul que je dérangeais.",
+      "choices": [
+        {
+          "id": "choice_4b",
+          "text": "Et si tu laissais les autres décider s'ils veulent te voir ?",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 15, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_part",
+      "character": "Jules",
+      "text": "*murmure* Plus que tout. Mais j'ai l'impression d'avoir raté le train. Tout le monde a ses groupes, ses habitudes. Y'a plus de place pour moi.",
+      "choices": [
+        {
+          "id": "choice_4c",
+          "text": "Les amitiés se créent à tout âge. Il suffit d'un premier pas.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 15, "motivation": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_skill",
+      "character": "Jules",
+      "text": "*lueur d'espoir* Une compétence ? Tu veux dire que c'est pas juste... quelque chose qu'on a ou qu'on a pas ?",
+      "choices": [
+        {
+          "id": "choice_4d",
+          "text": "Exactement. Les connexions humaines, ça se pratique.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_daily",
+      "character": "Jules",
+      "text": "*voix qui craque* C'est... ouais. Y'a des soirs où je me couche en ayant vu personne et... ça fait bizarre d'exister sans témoin.",
+      "choices": [
+        {
+          "id": "choice_4e",
+          "text": "Tu existes. Et cette conversation en est la preuve.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 20, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_routine",
+      "character": "Jules",
+      "text": "*soupir profond* Engourdi. C'est confortable parce que je risque rien. Mais c'est aussi... vide. Comme un fantôme dans ma propre vie.",
+      "choices": [
+        {
+          "id": "choice_4f",
+          "text": "La sécurité du vide versus le risque de la connexion. C'est un choix difficile.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 10, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_5_final",
+      "character": "Jules",
+      "text": "*respire un grand coup* Tu sais... ça fait du bien de parler. Pour de vrai. Je me souviens plus de la dernière fois où quelqu'un m'a vraiment écouté.",
+      "choices": [
+        {
+          "id": "choice_final",
+          "text": "Tu mérites d'être écouté. Et tu peux créer plus de moments comme celui-ci.",
+          "nextDialogId": "ending",
+          "effects": { "sociability": 15 }
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "character": "Jules",
+      "text": "*petit sourire, le premier* Je vais peut-être... envoyer un message à quelqu'un ce soir. Juste pour voir. Sans attentes. *te regarde* Merci d'avoir frappé.",
+      "choices": [],
+      "isEnding": true,
+      "endingQuestion": "Et toi ? Y a-t-il quelqu'un que tu as perdu de vue et que tu aimerais recontacter ? Qu'est-ce qui t'empêche de faire le premier pas ? Que pourrais-tu faire aujourd'hui pour te sentir plus connecté(e) aux autres ?"
+    }
+  ]
+}

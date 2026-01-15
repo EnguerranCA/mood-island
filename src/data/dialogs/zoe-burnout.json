@@ -1,0 +1,262 @@
+{
+  "zoe": [
+    {
+      "id": "start",
+      "character": "Zoé",
+      "text": "*t'ouvre en pyjama à 15h, cheveux en bataille* Oh... salut. Désolée pour le bazar. Et pour ma tête. Et pour... *geste vague* tout ça. J'avais prévu de ranger mais... je suis tellement fatiguée.",
+      "choices": [
+        {
+          "id": "choice_1a",
+          "text": "T'inquiète, on est entre voisins. Ça va toi ?",
+          "nextDialogId": "dialog_2_how",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_1b",
+          "text": "Fatiguée de quoi ? T'as l'air épuisée.",
+          "nextDialogId": "dialog_2_tired",
+          "effects": { "anxiety": -5 }
+        },
+        {
+          "id": "choice_1c",
+          "text": "Tu dors assez ?",
+          "nextDialogId": "dialog_2_sleep"
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_how",
+      "character": "Zoé",
+      "text": "*rire fatigué* Si ça va ? Je sais plus. Je fais tout ce qu'il faut. Cours, boulot, associations, projets... Mais j'ai l'impression d'être une batterie qui se recharge plus.",
+      "choices": [
+        {
+          "id": "choice_2a",
+          "text": "Une batterie qui se recharge plus... depuis quand ?",
+          "nextDialogId": "dialog_3_when",
+          "effects": { "sociability": 10 }
+        },
+        {
+          "id": "choice_2b",
+          "text": "Ça fait beaucoup de choses tout ça...",
+          "nextDialogId": "dialog_3_lot",
+          "effects": { "anxiety": -5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_tired",
+      "character": "Zoé",
+      "text": "*s'effondre sur le canapé* De TOUT. De me lever, de sourire, de répondre aux messages, d'être performante. C'est comme courir un marathon qui finit jamais.",
+      "choices": [
+        {
+          "id": "choice_2c",
+          "text": "Depuis quand tu cours ce marathon ?",
+          "nextDialogId": "dialog_3_marathon",
+          "effects": { "anxiety": -10 }
+        },
+        {
+          "id": "choice_2d",
+          "text": "Tu t'es arrêtée de courir récemment ?",
+          "nextDialogId": "dialog_3_stop",
+          "effects": { "motivation": 5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_2_sleep",
+      "character": "Zoé",
+      "text": "*grimace* Dormir ? Même quand je dors 10 heures je me réveille épuisée. C'est pas un problème de quantité. C'est comme si... mon cerveau refusait de se reposer.",
+      "choices": [
+        {
+          "id": "choice_2e",
+          "text": "Tu penses à quoi quand tu essaies de te reposer ?",
+          "nextDialogId": "dialog_3_thoughts",
+          "effects": { "sociability": 5 }
+        },
+        {
+          "id": "choice_2f",
+          "text": "Tu t'autorises vraiment à ne rien faire parfois ?",
+          "nextDialogId": "dialog_3_nothing",
+          "effects": { "motivation": 5, "anxiety": -5 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_when",
+      "character": "Zoé",
+      "text": "*compte sur ses doigts* Ça a commencé doucement. Genre y'a 6 mois j'étais motivée, pleine d'énergie. Maintenant faire mon lit c'est une victoire.",
+      "choices": [
+        {
+          "id": "choice_3a",
+          "text": "Qu'est-ce qui a changé en 6 mois ?",
+          "nextDialogId": "dialog_4_changed",
+          "effects": { "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_lot",
+      "character": "Zoé",
+      "text": "*sur la défensive* Tout le monde fait ça ! Les autres y arrivent. Pourquoi pas moi ? *voix qui craque* Qu'est-ce qui va pas chez moi ?",
+      "choices": [
+        {
+          "id": "choice_3b",
+          "text": "Peut-être que les autres montrent pas qu'ils galèrent aussi ?",
+          "nextDialogId": "dialog_4_others",
+          "effects": { "anxiety": -15, "sociability": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_marathon",
+      "character": "Zoé",
+      "text": "*réfléchit* Depuis le lycée je pense. J'ai toujours été celle qui gère tout, qui aide tout le monde, qui dit jamais non. C'est mon identité.",
+      "choices": [
+        {
+          "id": "choice_3c",
+          "text": "Et qui s'occupe de Zoé pendant qu'elle s'occupe des autres ?",
+          "nextDialogId": "dialog_4_care",
+          "effects": { "anxiety": -10, "sociability": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_stop",
+      "character": "Zoé",
+      "text": "*paniquée* M'arrêter ? Non ! Si je m'arrête... *cherche ses mots* Si je m'arrête je suis quoi ? Juste quelqu'un de... normal ? De pas productif ?",
+      "choices": [
+        {
+          "id": "choice_3d",
+          "text": "Ta valeur ne dépend pas de ta productivité.",
+          "nextDialogId": "dialog_4_value",
+          "effects": { "anxiety": -15, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_thoughts",
+      "character": "Zoé",
+      "text": "*soupir* À tout ce que j'ai pas fait. Les mails pas envoyés, les projets en retard, les gens à rappeler. Ma to-do list me suit même dans mes rêves.",
+      "choices": [
+        {
+          "id": "choice_3e",
+          "text": "Et si tu laissais tomber certaines choses de cette liste ?",
+          "nextDialogId": "dialog_4_drop",
+          "effects": { "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_3_nothing",
+      "character": "Zoé",
+      "text": "*air coupable* Ne rien faire c'est... perdre du temps. Et perdre du temps c'est nul. Je DEVRAIS être productive. Toujours.",
+      "choices": [
+        {
+          "id": "choice_3f",
+          "text": "Le repos c'est pas perdre du temps, c'est investir dans demain.",
+          "nextDialogId": "dialog_4_rest",
+          "effects": { "anxiety": -10, "motivation": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_changed",
+      "character": "Zoé",
+      "text": "*réalise* J'ai juste... continué à empiler sans jamais vider. Nouvelles responsabilités, nouveaux projets. Et je me suis jamais demandé si je pouvais tenir.",
+      "choices": [
+        {
+          "id": "choice_4a",
+          "text": "Dire non à certaines choses, c'est dire oui à ta santé.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_others",
+      "character": "Zoé",
+      "text": "*murmure* Tu crois ? Mais ils ont l'air tellement... ensemble. Pas comme moi qui peut même pas ouvrir ses mails sans angoisser.",
+      "choices": [
+        {
+          "id": "choice_4b",
+          "text": "Chacun cache ses batailles. T'es pas seule dans ce que tu ressens.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_care",
+      "character": "Zoé",
+      "text": "*long silence* ...Personne. Parce que je demande jamais d'aide. C'est moi qui aide. C'est... *voix brisée* C'est ce que je suis censée faire.",
+      "choices": [
+        {
+          "id": "choice_4c",
+          "text": "Demander de l'aide, c'est pas un signe de faiblesse. C'est du courage.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 20, "anxiety": -15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_value",
+      "character": "Zoé",
+      "text": "*les yeux écarquillés* Mais si je fais rien... qu'est-ce qui fait que les gens voudraient être avec moi ?",
+      "choices": [
+        {
+          "id": "choice_4d",
+          "text": "Les gens qui t'aiment t'aiment pour qui tu es, pas pour ce que tu fais.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "sociability": 15, "anxiety": -15, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_drop",
+      "character": "Zoé",
+      "text": "*terrorisée* Laisser tomber ? Mais les gens comptent sur moi ! Je peux pas les décevoir !",
+      "choices": [
+        {
+          "id": "choice_4e",
+          "text": "Et toi ? Tu comptes pas aussi ? Te décevoir toi-même c'est ok ?",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "motivation": 15, "anxiety": -10 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_4_rest",
+      "character": "Zoé",
+      "text": "*comme si elle entendait ça pour la première fois* Investir dans demain... Je vois ça comme de la paresse. Mais c'est vrai qu'à force, demain j'aurai plus rien à donner.",
+      "choices": [
+        {
+          "id": "choice_4f",
+          "text": "On peut pas verser d'un verre vide. Il faut te remplir d'abord.",
+          "nextDialogId": "dialog_5_final",
+          "effects": { "anxiety": -15, "motivation": 15 }
+        }
+      ]
+    },
+    {
+      "id": "dialog_5_final",
+      "character": "Zoé",
+      "text": "*larmes silencieuses* Je crois que... j'ai besoin d'aide. C'est la première fois que je le dis à voix haute. C'est terrifiant mais... aussi un soulagement ?",
+      "choices": [
+        {
+          "id": "choice_final",
+          "text": "C'est le premier pas le plus courageux. Je suis fier/fière de toi.",
+          "nextDialogId": "ending",
+          "effects": { "sociability": 10, "motivation": 10 }
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "character": "Zoé",
+      "text": "*s'essuie les yeux* Tu sais quoi ? Demain je vais annuler un truc. UN truc. C'est petit mais... c'est un début. Et peut-être que je vais prendre un vrai jour off. Sans culpabiliser. ...Bon, avec un peu de culpabilité. Mais j'essaie.",
+      "choices": [],
+      "isEnding": true,
+      "endingQuestion": "Et toi ? Quand as-tu pris une vraie pause pour la dernière fois ? Y a-t-il des responsabilités que tu pourrais déléguer ou abandonner ? De quoi aurais-tu besoin pour te sentir moins épuisé(e) ?"
+    }
+  ]
+}
