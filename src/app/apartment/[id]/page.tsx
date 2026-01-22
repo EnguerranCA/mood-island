@@ -176,7 +176,7 @@ export default function ApartmentPage() {
     );
   }
 
-  // Dialogue en cours
+  // Dialogue en cours - le fond est maintenant dans le wrapper principal
   return (
     <div className="min-h-screen p-4">
       {/* Fond de l'appartement */}
@@ -194,7 +194,7 @@ export default function ApartmentPage() {
         </Link>
 
         {/* Avatar du résident */}
-        <div className="flex justify-center mb-6">
+        <div className="flex justify-center">
           <ResidentAvatar 
             name={resident.name}
             color={resident.color}

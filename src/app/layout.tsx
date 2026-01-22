@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Nunito } from "next/font/google";
+import { Nunito, Press_Start_2P } from "next/font/google";
 import "./globals.css";
 import { GameProvider } from "@/context/GameContext";
 import StatsBar from "@/components/StatsBar";
@@ -8,6 +8,12 @@ const nunito = Nunito({
   variable: "--font-nunito",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
+});
+
+const pressStart = Press_Start_2P({
+  variable: "--font-pixel",
+  subsets: ["latin"],
+  weight: ["400"],
 });
 
 export const metadata: Metadata = {
@@ -22,7 +28,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body className={`${nunito.variable} font-sans antialiased bg-gradient-to-b from-sky-100 to-emerald-50 min-h-screen`}>
+      <body className={`${nunito.variable} ${pressStart.variable} font-sans antialiased bg-gradient-to-b from-sky-100 to-emerald-50 min-h-screen`}>
         <GameProvider>
           <StatsBar />
           <main className="pt-16">

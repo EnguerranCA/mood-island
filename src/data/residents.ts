@@ -27,7 +27,7 @@ export const residents: Resident[] = [
     color: '#B8A9C9', // Violet pastel
     apartment: 2,
     floor: 1,
-    position: 'center-left',
+    position: 'center',
     dialogFile: 'ines-impostor',
     isCompleted: false,
   },
@@ -39,7 +39,7 @@ export const residents: Resident[] = [
     color: '#F9D5A7', // Orange pastel
     apartment: 3,
     floor: 1,
-    position: 'center-right',
+    position: 'right',
     dialogFile: 'theo-procrastination',
     isCompleted: false,
   },
@@ -49,7 +49,7 @@ export const residents: Resident[] = [
     theme: 'exam-pressure',
     description: 'Maya se met une pression énorme pour ses examens.',
     color: '#FFB3BA', // Rose pastel
-    apartment: 5,
+    apartment: 4,
     floor: 2,
     position: 'left',
     dialogFile: 'maya-exam-pressure',
@@ -61,9 +61,9 @@ export const residents: Resident[] = [
     theme: 'isolation',
     description: 'Jules s\'est isolé et a perdu le contact avec les autres.',
     color: '#87CEEB', // Bleu pastel
-    apartment: 6,
+    apartment: 5,
     floor: 2,
-    position: 'center-left',
+    position: 'center',
     dialogFile: 'jules-isolation',
     isCompleted: false,
   },
@@ -73,9 +73,9 @@ export const residents: Resident[] = [
     theme: 'burnout',
     description: 'Zoé est épuisée à force de vouloir tout gérer.',
     color: '#FFE4B5', // Pêche pastel
-    apartment: 9,
-    floor: 3,
-    position: 'left',
+    apartment: 6,
+    floor: 2,
+    position: 'right',
     dialogFile: 'zoe-burnout',
     isCompleted: false,
   },
@@ -93,9 +93,9 @@ export const initialGameState: GameState = {
   reflections: {},
 };
 
-// Configuration de l'immeuble : 3 étages x 4 appartements
+// Configuration de l'immeuble : 2 étages x 3 appartements
 export const buildingConfig = {
-  floors: 3,
-  apartmentsPerFloor: 4,
-  positions: ['left', 'center-left', 'center-right', 'right'] as const,
+  floors: 2,
+  apartmentsPerFloor: 3,
+  positions: ['left', 'center', 'right'] as const,
 };

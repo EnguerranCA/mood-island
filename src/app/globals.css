@@ -23,6 +23,10 @@ body {
   background: linear-gradient(to bottom, #e0f2fe, #ecfdf5);
   color: var(--foreground);
   font-family: var(--font-nunito), Arial, Helvetica, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
 }
 
 /* Animations personnalisées */

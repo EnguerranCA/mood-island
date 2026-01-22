@@ -1,31 +1,45 @@
 import Building from '@/components/Building';
-import Island from '@/components/Island';
+import Island, { IslandGround } from '@/components/Island';
 import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="min-h-screen">
-      {/* Header */}
-      <header className="text-center py-8 px-4">
-        <h1 className="text-4xl md:text-5xl font-bold text-slate-700 mb-2">
-          🏝️ Mood Island
-        </h1>
-        <p className="text-slate-500 max-w-md mx-auto">
-          Aide les habitants de ton île à résoudre leurs problèmes...
-          et peut-être les tiens aussi.
-        </p>
-      </header>
-
-      {/* Île et immeuble */}
-      <div className="relative px-4 pb-12">
+    <div className="min-h-screen relative">
+      {/* Fond ciel qui se répète horizontalement */}
+      <div 
+        className="fixed inset-0 -z-10"
+        style={{
+          backgroundImage: 'url(/sky.png)',
+          backgroundSize: 'auto 100%',
+          backgroundRepeat: 'repeat-x',
+          backgroundPosition: 'top center',
+        }}
+      />
+      
+      {/* Ciel et éléments en haut */}
+      <div className="relative px-4">
         <Island />
-        <div className="relative z-10 -mt-8">
-          <Building />
-        </div>
+      </div>
+      
+      {/* Titre en police pixel par-dessus l'immeuble */}
+      <div className="mt-20 absolute z-20 text-center -mb-8 w-full">
+        <h1 className="font-[family-name:var(--font-pixel)] text-2xl md:text-6xl text-white drop-shadow-xl">
+           Mood Island
+        </h1>
+      </div>
+      
+      {/* Immeuble */}
+      <div className="relative z-10 px-4">
+        <Building />
+      </div>
+      
+      {/* Sol de l'île (sous l'immeuble) */}
+      <div className="relative px-4 -mt-2">
+        <IslandGround />
       </div>
 
       {/* Instructions */}
-      <div className="text-center pb-8 px-4">
+      <div className="text-center pb-8 px-4 mt-8">
         <p className="text-sm text-slate-400 mb-4">
           Clique sur un appartement pour parler à son habitant
         </p>

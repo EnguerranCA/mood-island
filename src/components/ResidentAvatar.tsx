@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 
 interface ResidentAvatarProps {
   name: string;
@@ -9,25 +10,54 @@ interface ResidentAvatarProps {
   size?: 'sm' | 'md' | 'lg';
 }
 
+// Liste des personnages qui ont une image personnalisée
+const charactersWithImages = ['maya', 'jules', 'zoe', ' leo', 'ines', 'theo'];
+
 export default function ResidentAvatar({ name, color, theme, size = 'md' }: ResidentAvatarProps) {
   const sizeClasses = {
-    sm: 'w-16 h-20',
-    md: 'w-24 h-32',
-    lg: 'w-32 h-44',
+    sm: 'w-64 h-64',
+    md: 'w-64 h-64',
+    lg: 'w-64 h-64',
+  };
+
+  const imageSizes = {
+    sm: { width: 512, height: 512 },
+    md: { width: 512, height: 512 },
+    lg: { width: 512, height: 512 },
   };
 
   const headSize = {
-    sm: 'w-10 h-10',
-    md: 'w-14 h-14',
-    lg: 'w-20 h-20',
+    sm: 'w-20 h-20',
+    md: 'w-28 h-28',
+    lg: 'w-40 h-40',
   };
 
   const bodySize = {
-    sm: 'w-12 h-8',
-    md: 'w-16 h-12',
-    lg: 'w-24 h-16',
+    sm: 'w-24 h-16',
+    md: 'w-32 h-24',
+    lg: 'w-48 h-32',
   };
 
+  const nameKey = name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const hasImage = charactersWithImages.includes(nameKey);
+
+  // Si le personnage a une image, on l'affiche
+  if (hasImage) {
+    return (
+      <div className={`${sizeClasses[size]} relative flex flex-col items-center`}>
+        <Image
+          src={`/characters/${nameKey}.png`}
+          alt={name}
+          width={imageSizes[size].width}
+          height={imageSizes[size].height}
+          className="object-contain"
+          priority
+        />
+      </div>
+    );
+  }
+
+  // Sinon, on affiche l'avatar généré
   // Couleurs de peau variées style Mii
   const skinColors = ['#FFE0BD', '#F5D0B5', '#D4A574', '#C68642', '#8D5524'];
   const skinColor = skinColors[name.length % skinColors.length];
@@ -42,7 +72,7 @@ export default function ResidentAvatar({ name, color, theme, size = 'md' }: Resi
     zoe: { color: '#8B4513', style: 'messy' },
   };
 
-  const hair = hairStyles[name.toLowerCase()] || { color: '#4A3728', style: 'short' };
+  const hair = hairStyles[nameKey] || { color: '#4A3728', style: 'short' };
 
   return (
     <div className={`${sizeClasses[size]} relative flex flex-col items-center`}>
