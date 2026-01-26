@@ -35,7 +35,7 @@ export interface Resident {
   color: string; // Couleur pastel associée
   apartment: number; // 1-12
   floor: number; // 1-3
-  position: 'left' | 'center-left' | 'center-right' | 'right';
+  position: 'left' | 'center-left' | 'center' | 'center-right' | 'right';
   dialogFile: string;
   isCompleted: boolean;
   playerReflection?: string; // Réponse écrite du joueur
